@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Mridul Sharma — full-stack engineer" width="100%" />
+<img src="https://raw.githubusercontent.com/MridulSharma570/MridulSharma570/f79c9faf638d/assets/banner.png" alt="Mridul Sharma — full-stack engineer" width="100%" />
 
 # Mridul Sharma
 
