@@ -40,6 +40,12 @@ From the portfolio's [journal](https://mridul-sharma-portfolio-zeta.vercel.app/w
 - **[Designing for failure: AgriSense's three-tier crop advice](https://mridul-sharma-portfolio-zeta.vercel.app/writing/agrisense-three-tier-fallback)** — why AgriSense answers even when the ML service is down (Nov 2026)
 - **[Bring your own key, no database: how ReplyCraft AI handles API keys](https://mridul-sharma-portfolio-zeta.vercel.app/writing/replycraft-bring-your-own-key)** — 12 providers without storing keys or email (Nov 2026)
 
+## At a glance
+
+<p align="center">
+<img src="assets/stats.svg" alt="GitHub stats — total stars, featured repositories, followers and top languages" width="660" />
+</p>
+
 ## Recently active
 
 *Refreshes automatically on every push to this repository and every 6 hours, maintained by a GitHub Action.*
