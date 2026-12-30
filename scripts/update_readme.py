@@ -5,7 +5,11 @@ Updates exactly two delimited blocks in-place:
   <!-- auto:recent:start --> ... <!-- auto:recent:end -->
   <!-- auto:meta:start --> ... <!-- auto:meta:end -->
 
-The file is only modified when the repository table actually changed.
+Source code stays private: the table intentionally publishes only repo
+names, language, last-push date and a live-URL when one exists — never
+links into the repositories themselves.
+
+The file is only modified when the table actually changed.
 """
 import json
 import os
@@ -64,7 +68,7 @@ def recent_table() -> str:
         pushed = (r.get("pushed_at") or "")[:10]
         home = (r.get("homepage") or "").strip()
         live = f"[↗]({home})" if home.startswith("http") else "—"
-        rows.append(f"| [{name}]({r['html_url']}) | {desc} | {pushed} | {live} |")
+        rows.append(f"| {name} | {desc} | {pushed} | {live} |")
         if len(rows) >= KEEP:
             break
     if not rows:

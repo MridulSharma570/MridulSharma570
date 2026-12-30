@@ -26,23 +26,23 @@ Full-stack engineer building production AI — multi-agent market intelligence, 
 | **[AgriSense AI](https://agri-sense-ai-three.vercel.app)** | Smart-farming platform — KrishiMitra assistant, disease detection, mandi prices, crop calendar | HTML · JS · Python | [↗](https://agri-sense-ai-three.vercel.app) |
 | **Vesper** | Anonymous pseudonymous messaging — one codebase across PWA, Android, iOS and Windows | Fastify · React · Capacitor · Electron | — |
 | **[OutreachPilot](https://outreach-pilot-pink.vercel.app)** | Cold-outreach automation — lead scoring, personalised sequences, auto-stop on reply, $0 infrastructure | Python | [↗](https://outreach-pilot-pink.vercel.app) |
-| **[MeetingAI](https://github.com/MridulSharma570/AI-Meeting-Assistant)** | Meeting assistant — transcription, summaries, action items and follow-ups | Next.js · FastAPI · PostgreSQL | [repo](https://github.com/MridulSharma570/AI-Meeting-Assistant) |
+| **[MeetingAI](https://ai-meeting-assistant-dun.vercel.app)** | Meeting assistant — transcription, summaries, action items and follow-ups | Next.js · FastAPI · PostgreSQL | [↗](https://ai-meeting-assistant-dun.vercel.app) |
 | **[ResumeAI Pro](https://resume-ai-pro-seven.vercel.app)** | Career-intelligence platform — deterministic ATS scoring first, AI second | TypeScript · React | [↗](https://resume-ai-pro-seven.vercel.app) |
 | **[ReplyCraft AI](https://email-reply-agent-eight.vercel.app)** | Executive email replies — twelve AI providers behind one interface | Python · Flask | [↗](https://email-reply-agent-eight.vercel.app) |
 | **AI Trading Agents** | NSE/BSE and crypto assistant — 25+ indicators, ensemble scoring, VaR/Sharpe risk engine | TypeScript | — |
 
-*Most project repositories are private — live demos are public and linked above.*
+*Demos are public — source code stays private.*
 
 ## Recently active
 
-*Refreshes automatically on every push to this repository and every 6 hours — maintained by [auto-update-readme](.github/workflows/auto-update-readme.yml).*
+*Refreshes automatically on every push to this repository and every 6 hours, maintained by a GitHub Action.*
 
 <!-- auto:recent:start -->
 | Repository | What | Updated | Live |
 |:-----------|:-----|:-------:|:----:|
-| [Clinora-AI](https://github.com/MridulSharma570/Clinora-AI) | TypeScript | 2026-10-24 | — |
-| [Ludo-Warrior](https://github.com/MridulSharma570/Ludo-Warrior) | Ludo Game | 2026-10-24 | — |
-| [AI-Meeting-Assistant](https://github.com/MridulSharma570/AI-Meeting-Assistant) | TypeScript | 2026-07-26 | [↗](https://ai-meeting-assistant-dun.vercel.app) |
+| Clinora-AI | TypeScript | 2026-10-24 | — |
+| Ludo-Warrior | Ludo Game | 2026-10-24 | — |
+| AI-Meeting-Assistant | TypeScript | 2026-07-26 | [↗](https://ai-meeting-assistant-dun.vercel.app) |
 <!-- auto:recent:end -->
 
 ## Stack
@@ -58,5 +58,5 @@ Full-stack engineer building production AI — multi-agent market intelligence, 
 ---
 
 <!-- auto:meta:start -->
-_Profile auto-updated 2026-12-30 14:07 UTC · generated from the GitHub API._
+_Profile auto-updated 2026-12-30 14:31 UTC · generated from the GitHub API._
 <!-- auto:meta:end -->
