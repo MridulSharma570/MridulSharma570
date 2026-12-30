@@ -36,7 +36,7 @@ style    prototype to production — shipped, not just committed
 | 🧠 | **[Resume-AI-Pro](https://github.com/MridulSharma570/Resume-AI-Pro)** | Career-intelligence — deterministic ATS scoring first, AI second. *TypeScript* | [↗](https://resume-ai-pro-seven.vercel.app) |
 | 📈 | **[AI-Trading-Agents](https://github.com/MridulSharma570/AI-Trading-Agents)** | NSE/BSE & crypto assistant — 25+ indicators, ensemble scoring, VaR/Sharpe risk engine. *TypeScript* | [↗](https://github.com/MridulSharma570/AI-Trading-Agents) |
 
-**Also shipped:** [MOF_2](https://github.com/MridulSharma570/MOF_2) (bakery client · Next.js) · [simar-kirana-store](https://github.com/MridulSharma570/simar-kirana-store) (client · live) · [Clinora-AI](https://github.com/MridulSharma570/Clinora-AI) · [Zenvra](https://github.com/MridulSharma570/Zenvra) · [Ludo-Warrior](https://github.com/MridulSharma570/Ludo-Warrior) · [Portfolio](https://github.com/MridulSharma570/Mridul_Sharma_Portfolio)
+**Also shipped:** [Clinora-AI](https://github.com/MridulSharma570/Clinora-AI) · [Zenvra](https://github.com/MridulSharma570/Zenvra) · [Ludo-Warrior](https://github.com/MridulSharma570/Ludo-Warrior) · [Portfolio](https://github.com/MridulSharma570/Mridul_Sharma_Portfolio)
 
 ## `$ cat ~/stack`
 
@@ -48,9 +48,13 @@ tools       Git · Linux · Vercel · SQLite · Electron · Capacitor
 
 ## `$ git status`
 
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=MridulSharma570&theme=tokyonight&hide_border=true&ring=818cf8&fire=d946ef&currStreakLabel=818cf8" alt="GitHub streak" />
-</p>
+```text
+on branch main · working tree clean · everything up to date
+
+contribution stats (total · current streak · longest streak) are tracked
+automatically by GitHub's own contribution graph — no third-party
+widgets and no self-updating images on this page.
+```
 
 ## `$ echo $contact`
 
