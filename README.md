@@ -1,67 +1,62 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Mridul Sharma — full-stack developer and AI builder" width="100%" />
+<img src="assets/banner.png" alt="Mridul Sharma — full-stack engineer" width="100%" />
 
 # Mridul Sharma
 
-**Full-Stack Developer & AI Builder**
+**Full-Stack Engineer · AI Products**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=1500&color=C7CDFF&center=true&vCenter=true&width=540&height=38&lines=I+ship+things+that+go+live.%3BReact+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+FastAPI%3BAI+agents%2C+web+apps+%26+cross-platform+products&repeat=true" alt="What I do" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3200&pause=1800&color=A8B7E0&center=true&vCenter=true&width=560&height=38&lines=Building+reliable+AI+products%3BReact+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+FastAPI%3BMulti-agent+systems+and+LLM+applications&repeat=true" alt="Focus areas" />
 
-**[Portfolio](https://mridul-sharma-portfolio-zeta.vercel.app) · [Email](mailto:sharmridulsharma85@gmail.com) · [GitHub](https://github.com/MridulSharma570)**
+**[Portfolio](https://mridul-sharma-portfolio-zeta.vercel.app)** · **[sharmridulsharma85@gmail.com](mailto:sharmridulsharma85@gmail.com)** · **[github.com/MridulSharma570](https://github.com/MridulSharma570)**
 
 </div>
 
 ---
 
-## `$ whoami`
+## Overview
 
-```text
-name     Mridul Sharma
-role     Full-Stack Developer & AI Builder
-focus    multi-agent systems · LLM products · cross-platform apps
-style    prototype to production — shipped, not just committed
-```
+Full-stack engineer building production AI — multi-agent market intelligence, smart-agriculture platforms, privacy-first messaging, and LLM-powered workflow tools. I design and ship complete products: React/Next.js and FastAPI on the front and back, PostgreSQL/SQLite behind, deployed on Vercel and Render.
 
-## `$ ls ~/projects`
+## Selected work
 
-| | Project | What it does | Live |
-|:-:|:--------|:-------------|:----:|
-| 📊 | **[Meridian](https://github.com/MridulSharma570/Meridian)** | Six autonomous agents + one translator turn one query into a board-ready market report. *FastAPI · multi-agent* | [↗](https://meridian-e5xg.onrender.com) |
-| 🌾 | **[AgriSense-AI](https://github.com/MridulSharma570/AgriSense-AI)** | AI smart-farming platform — KrishiMitra chatbot, disease detection, mandi prices, crop calendar. *HTML · JS · Python* | [↗](https://agri-sense-ai-three.vercel.app) |
-| 🕶️ | **[Vesper](https://github.com/MridulSharma570/Vesper)** | Anonymous pseudonymous messaging — one codebase across PWA, Android, iOS & Windows. *Fastify · React · Capacitor · Electron* | [↗](https://github.com/MridulSharma570/Vesper) |
-| ✉️ | **[OutreachPilot](https://github.com/MridulSharma570/OutreachPilot)** | AI cold-outreach agent — lead scoring, personalized 3-touch sequences, auto-stop on reply, $0 infra. *Python* | [↗](https://outreach-pilot-pink.vercel.app) |
-| 🎙️ | **[MeetingAI](https://github.com/MridulSharma570/AI-Meeting-Assistant)** | Meeting assistant — transcription → summaries → action items & follow-ups. *Next.js · FastAPI · PostgreSQL* | [↗](https://ai-meeting-assistant-dun.vercel.app) |
-| ✉️ | **[ReplyCraft AI](https://github.com/MridulSharma570/Email-Reply-Agent_1)** | Executive email replies with 12 switchable AI providers behind one UI. *Python · Flask* | [↗](https://email-reply-agent-eight.vercel.app) |
-| 🧠 | **[Resume-AI-Pro](https://github.com/MridulSharma570/Resume-AI-Pro)** | Career-intelligence — deterministic ATS scoring first, AI second. *TypeScript* | [↗](https://resume-ai-pro-seven.vercel.app) |
-| 📈 | **[AI-Trading-Agents](https://github.com/MridulSharma570/AI-Trading-Agents)** | NSE/BSE & crypto assistant — 25+ indicators, ensemble scoring, VaR/Sharpe risk engine. *TypeScript* | [↗](https://github.com/MridulSharma570/AI-Trading-Agents) |
+| Project | Focus | Stack | Live |
+|:--------|:------|:------|:----:|
+| **[Meridian](https://meridian-e5xg.onrender.com)** | Six autonomous agents + one translator turn a single query into a board-ready market report | FastAPI · Python | [↗](https://meridian-e5xg.onrender.com) |
+| **[AgriSense AI](https://agri-sense-ai-three.vercel.app)** | Smart-farming platform — KrishiMitra assistant, disease detection, mandi prices, crop calendar | HTML · JS · Python | [↗](https://agri-sense-ai-three.vercel.app) |
+| **Vesper** | Anonymous pseudonymous messaging — one codebase across PWA, Android, iOS and Windows | Fastify · React · Capacitor · Electron | — |
+| **[OutreachPilot](https://outreach-pilot-pink.vercel.app)** | Cold-outreach automation — lead scoring, personalised sequences, auto-stop on reply, $0 infrastructure | Python | [↗](https://outreach-pilot-pink.vercel.app) |
+| **[MeetingAI](https://github.com/MridulSharma570/AI-Meeting-Assistant)** | Meeting assistant — transcription, summaries, action items and follow-ups | Next.js · FastAPI · PostgreSQL | [repo](https://github.com/MridulSharma570/AI-Meeting-Assistant) |
+| **[ResumeAI Pro](https://resume-ai-pro-seven.vercel.app)** | Career-intelligence platform — deterministic ATS scoring first, AI second | TypeScript · React | [↗](https://resume-ai-pro-seven.vercel.app) |
+| **[ReplyCraft AI](https://email-reply-agent-eight.vercel.app)** | Executive email replies — twelve AI providers behind one interface | Python · Flask | [↗](https://email-reply-agent-eight.vercel.app) |
+| **AI Trading Agents** | NSE/BSE and crypto assistant — 25+ indicators, ensemble scoring, VaR/Sharpe risk engine | TypeScript | — |
 
-**Also shipped:** [Clinora-AI](https://github.com/MridulSharma570/Clinora-AI) · [Zenvra](https://github.com/MridulSharma570/Zenvra) · [Ludo-Warrior](https://github.com/MridulSharma570/Ludo-Warrior) · [Portfolio](https://github.com/MridulSharma570/Mridul_Sharma_Portfolio)
+*Most project repositories are private — live demos are public and linked above.*
 
-## `$ cat ~/stack`
+## Recently active
 
-```text
-languages   JavaScript · TypeScript · Python · C++ · HTML · CSS
-frameworks  React · Next.js · FastAPI · Node.js · Vite
-tools       Git · Linux · Vercel · SQLite · Electron · Capacitor
-```
+*Refreshes automatically on every push to this repository and every 6 hours — maintained by [auto-update-readme](.github/workflows/auto-update-readme.yml).*
 
-## `$ git status`
+<!-- auto:recent:start -->
+| Repository | What | Updated | Live |
+|:-----------|:-----|:-------:|:----:|
+| [Clinora-AI](https://github.com/MridulSharma570/Clinora-AI) | TypeScript | 2026-10-24 | — |
+| [Ludo-Warrior](https://github.com/MridulSharma570/Ludo-Warrior) | Ludo Game | 2026-10-24 | — |
+| [AI-Meeting-Assistant](https://github.com/MridulSharma570/AI-Meeting-Assistant) | TypeScript | 2026-07-26 | [↗](https://ai-meeting-assistant-dun.vercel.app) |
+<!-- auto:recent:end -->
 
-```text
-on branch main · working tree clean · everything up to date
+## Stack
 
-contribution stats (total · current streak · longest streak) are tracked
-automatically by GitHub's own contribution graph — no third-party
-widgets and no self-updating images on this page.
-```
+**Languages** — JavaScript · TypeScript · Python · C++ · HTML · CSS
+**Frameworks** — React · Next.js · FastAPI · Node.js · Vite
+**Tooling** — Git · Linux · Vercel · Docker · SQLite · Electron · Capacitor
 
-## `$ echo $contact`
+## Contact
 
-<div align="center">
+**[sharmridulsharma85@gmail.com](mailto:sharmridulsharma85@gmail.com)** · **[mridul-sharma-portfolio-zeta.vercel.app](https://mridul-sharma-portfolio-zeta.vercel.app)**
 
-Open to hard problems and good teams.
+---
 
-**[sharmridulsharma85@gmail.com](mailto:sharmridulsharma85@gmail.com) · [mridul-sharma-portfolio-zeta.vercel.app](https://mridul-sharma-portfolio-zeta.vercel.app)**
-
-</div>
+<!-- auto:meta:start -->
+_Profile auto-updated 2026-12-30 14:07 UTC · generated from the GitHub API._
+<!-- auto:meta:end -->
