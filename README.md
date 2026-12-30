@@ -4,11 +4,11 @@
 
 # Mridul Sharma
 
-**Full-Stack Engineer · AI Products**
+**AI/ML Engineer · Web Developer**
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3200&pause=1800&color=A8B7E0&center=true&vCenter=true&width=560&height=38&lines=Building+reliable+AI+products%3BReact+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+FastAPI%3BMulti-agent+systems+and+LLM+applications&repeat=true" alt="Focus areas" />
 
-**[Portfolio](https://mridul-sharma-portfolio-zeta.vercel.app)** · **[sharmridulsharma85@gmail.com](mailto:sharmridulsharma85@gmail.com)** · **[github.com/MridulSharma570](https://github.com/MridulSharma570)**
+**[Portfolio](https://mridul-sharma-portfolio-zeta.vercel.app)** · **[sharmamridul1@outlook.com](mailto:sharmamridul1@outlook.com)** · **[github.com/MridulSharma570](https://github.com/MridulSharma570)**
 
 </div>
 
@@ -16,7 +16,7 @@
 
 ## Overview
 
-Full-stack engineer building production AI — multi-agent market intelligence, smart-agriculture platforms, privacy-first messaging, and LLM-powered workflow tools. I design and ship complete products: React/Next.js and FastAPI on the front and back, PostgreSQL/SQLite behind, deployed on Vercel and Render.
+AI/ML engineer and web developer building useful AI products around real workflows — from multilingual assistants and document automation to secure, real-time apps — then taking them from idea to launch. Open to AI/ML roles and freelance web projects.
 
 ## Selected work
 
@@ -33,6 +33,13 @@ Full-stack engineer building production AI — multi-agent market intelligence, 
 
 *Demos are public — source code stays private.*
 
+## Writing
+
+From the portfolio's [journal](https://mridul-sharma-portfolio-zeta.vercel.app/writing):
+
+- **[Designing for failure: AgriSense's three-tier crop advice](https://mridul-sharma-portfolio-zeta.vercel.app/writing/agrisense-three-tier-fallback)** — why AgriSense answers even when the ML service is down (Nov 2026)
+- **[Bring your own key, no database: how ReplyCraft AI handles API keys](https://mridul-sharma-portfolio-zeta.vercel.app/writing/replycraft-bring-your-own-key)** — 12 providers without storing keys or email (Nov 2026)
+
 ## Recently active
 
 *Refreshes automatically on every push to this repository and every 6 hours, maintained by a GitHub Action.*
@@ -48,12 +55,17 @@ Full-stack engineer building production AI — multi-agent market intelligence, 
 ## Stack
 
 **Languages** — JavaScript · TypeScript · Python · C++ · HTML · CSS
-**Frameworks** — React · Next.js · FastAPI · Node.js · Vite
-**Tooling** — Git · Linux · Vercel · Docker · SQLite · Electron · Capacitor
+**AI / ML** — TensorFlow · Scikit-learn · OpenCV · LangChain · OpenAI · Gemini · Claude · Ollama
+**Frameworks** — React · Next.js · FastAPI · Node.js · Vite · Flask
+**Tooling** — Git · Linux · Docker · Vercel · Supabase · PostgreSQL · SQLite · Electron · Capacitor
 
-## Contact
+## Work with me
 
-**[sharmridulsharma85@gmail.com](mailto:sharmridulsharma85@gmail.com)** · **[mridul-sharma-portfolio-zeta.vercel.app](https://mridul-sharma-portfolio-zeta.vercel.app)**
+Open to **AI/ML roles** and **freelance web projects**.
+
+**[Start a project](https://mridul-sharma-portfolio-zeta.vercel.app/hire-me)** · **[Resume (PDF)](https://mridul-sharma-portfolio-zeta.vercel.app/resume.pdf)** · **[sharmamridul1@outlook.com](mailto:sharmamridul1@outlook.com)**
+
+Full case studies, services and process: [mridul-sharma-portfolio-zeta.vercel.app](https://mridul-sharma-portfolio-zeta.vercel.app)
 
 ---
 
